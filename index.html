@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>SSE 流式响应解析器 · LLM Stream Viewer | ModbAPI</title>
+    <meta
+      name="description"
+      content="从已保存的 SSE 文本还原增量回答，按候选序号拆分输出，标注结束事件和异常数据。"
+    />
+    <link rel="canonical" href="https://modb-api.github.io/llm-sse-viewer/" />
+    <meta property="og:title" content="SSE 流式响应解析器 · LLM Stream Viewer" />
+    <meta
+      property="og:description"
+      content="从已保存的 SSE 文本还原增量回答，按候选序号拆分输出，标注结束事件和异常数据。"
+    />
+    <meta property="og:url" content="https://modb-api.github.io/llm-sse-viewer/" />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "SSE 流式响应解析器",
+        "alternateName": "LLM Stream Viewer",
+        "description": "从已保存的 SSE 文本还原增量回答，按候选序号拆分输出，标注结束事件和异常数据。",
+        "url": "https://modb-api.github.io/llm-sse-viewer/",
+        "inLanguage": "zh-CN",
+        "operatingSystem": "Any",
+        "applicationCategory": "DeveloperApplication",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    </script>
+    <script defer src="app.js"></script>
+  </head>
+  <body data-tool="llm-sse-viewer">
+    <main>
+      <nav>
+        <a href="https://modb-api.github.io/ai-model-guide/"><b>M</b> ModbAPI　/　模型指南</a
+        ><a href="https://github.com/Modb-API/llm-sse-viewer">GitHub 源码 ↗</a>
+      </nav>
+      <header>
+        <small>LLM STREAM VIEWER</small>
+        <h1>SSE 流式响应解析器</h1>
+        <p>从已保存的 SSE 文本还原增量回答，按候选序号拆分输出，标注结束事件和异常数据。</p>
+      </header>
+      <section id="work">
+        <form id="settings">
+          <div class="bar">
+            <h2>事件记录</h2>
+            <button type="button" id="reset">恢复示例</button>
+          </div>
+          <label
+            >粘贴 SSE 文本 · 事件之间留空行<textarea id="stream" rows="10" spellcheck="false">
+data: {&quot;choices&quot;:[{&quot;index&quot;:0,&quot;delta&quot;:{&quot;content&quot;:&quot;清晨，&quot;}}]}
+
+data: {&quot;choices&quot;:[{&quot;index&quot;:0,&quot;delta&quot;:{&quot;content&quot;:&quot;湖面起了薄雾。&quot;},&quot;finish_reason&quot;:&quot;stop&quot;}]}
+
+data: [DONE]</textarea
+            ></label
+          ><label
+            >查看方式<select id="view">
+              <option>拼接回答</option>
+              <option>逐事件明细</option>
+            </select></label
+          >
+        </form>
+        <aside>
+          <div class="bar">
+            <h2 id="heading">解析结果</h2>
+            <div class="acts" id="actions">
+              <button id="copy">复制</button><button class="primary" id="save">下载</button>
+            </div>
+          </div>
+          <p id="status" role="status"></p>
+          <pre id="result" tabindex="0"></pre>
+          <p>输入仅在当前页面处理。刷新页面前请保存结果。</p>
+        </aside>
+      </section>
+      <article>
+        <div>
+          <strong>01　保留事件边界</strong>
+          <p>
+            粘贴已有响应正文，保留 data: 前缀和空行。支持常见 choices
+            文本增量、response.output_text.delta 和 content_block_delta 的文本片段。
+          </p>
+        </div>
+        <div>
+          <strong>02　区分候选</strong>
+          <p>
+            同一序号按到达顺序拼接，不同候选分开显示。工具参数和其他非文本字段保留在事件明细里。
+          </p>
+        </div>
+        <div>
+          <strong>03　检查结束信号</strong>
+          <p>
+            识别 [DONE]、response.completed 和
+            message_stop。没有这些标记时请对照原始日志；标记缺失本身不能证明连接异常。
+          </p>
+        </div>
+      </article>
+      <footer>
+        <a href="https://modb-api.github.io/ai-model-guide/">浏览模型与实战教程 →</a
+        ><a
+          href="https://modbapi.com/zh/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=llm-sse-viewer&amp;utm_content=tool"
+          >在 ModbAPI 查看模型和价格 ↗</a
+        >
+      </footer>
+    </main>
+  </body>
+</html>
