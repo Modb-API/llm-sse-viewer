@@ -1,0 +1,16 @@
+# SSE 流式响应解析器 · LLM Stream Viewer / SSE stream inspector
+
+> 从已保存的 SSE 文本还原增量回答，按候选序号拆分输出，标注结束事件和异常数据。
+
+Paste a saved event stream. Compare the reconstructed text with the original events and inspect each choice separately before diagnosing missing output.
+
+## Links
+
+- [Tool](https://modb-api.github.io/llm-sse-viewer/)
+- [README](https://github.com/Modb-API/llm-sse-viewer/blob/main/README.en.md)
+- [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=llm-sse-viewer&utm_content=llms)
+- [GPT 兼容接口：Chat Completions 与 Responses 怎么迁移？](https://modb-api.github.io/ai-model-guide/guide-gpt-protocols.html)
+- [gpt-6.2-sol](https://modb-api.github.io/ai-model-guide/gpt-6.2-sol.html)
+- [gpt-6.3-astra](https://modb-api.github.io/ai-model-guide/gpt-6.3-astra.html)
+- [模型 JSON 输出检查器 · JSON Output Checker](https://modb-api.github.io/llm-json-checker/)
+- [AI 编程助手 · 配置指南](https://modb-api.github.io/ai-coding-api-guide/)

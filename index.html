@@ -32,6 +32,11 @@
       }
     </script>
     <script defer src="app.js"></script>
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="SSE 流式响应解析器 · LLM Stream Viewer" />
+    <meta name="twitter:description" content="从已保存的 SSE 文本还原增量回答，按候选序号拆分输出，标注结束事件和异常数据。" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:site_name" content="ModbAPI" />
   </head>
   <body data-tool="llm-sse-viewer">
     <main>
@@ -99,6 +104,7 @@ data: [DONE]</textarea
           </p>
         </div>
       </article>
+      <aside class="next-steps"><h2>怎样排查流式文字缺失？</h2><p>按候选序号分别查看增量片段，再回到原始事件核对结束标记和解析失败的行。</p><p><a href="https://modb-api.github.io/ai-model-guide/guide-gpt-protocols.html">GPT 兼容接口：Chat Completions 与 Responses 怎么迁移？</a> · <a href="https://modb-api.github.io/ai-model-guide/gpt-6.2-sol.html">gpt-6.2-sol</a> · <a href="https://modb-api.github.io/ai-model-guide/gpt-6.3-astra.html">gpt-6.3-astra</a> · <a href="https://modb-api.github.io/llm-json-checker/">模型 JSON 输出检查器 · JSON Output Checker</a> · <a href="https://modb-api.github.io/ai-coding-api-guide/">AI 编程助手 · 配置指南</a></p></aside>
       <footer>
         <a href="https://modb-api.github.io/ai-model-guide/">浏览模型与实战教程 →</a
         ><a

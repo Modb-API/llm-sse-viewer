@@ -247,3 +247,7 @@ section.review aside {
     gap: 6px;
   }
 }
+
+.next-steps { margin: 2rem 0; border-top: 1px solid currentColor; padding-top: 1rem; line-height: 1.8; overflow-wrap: anywhere; }
+.next-steps h2 { font-size: 1.1rem; }
+.next-steps a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
