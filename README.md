@@ -4,7 +4,7 @@
 
 从已保存的 SSE 文本还原增量回答，按候选序号拆分输出，标注结束事件和异常数据。
 
-[在线使用](https://modb-api.github.io/llm-sse-viewer/) · [AI 模型选型与接入指南](https://modb-api.github.io/ai-model-guide/) · [ModbAPI 模型与价格](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=llm-sse-viewer&utm_content=readme)
+[在线使用](https://kit.modbapi.com/llm-sse-viewer/) · [AI 模型选型与接入指南](https://guide.modbapi.com/) · [ModbAPI 模型与价格](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=llm-sse-viewer&utm_content=readme)
 
 ## 使用方法
 
@@ -34,4 +34,4 @@
 
 按候选序号分别查看增量片段，再回到原始事件核对结束标记和解析失败的行。
 
-[GPT 兼容接口：Chat Completions 与 Responses 怎么迁移？](https://modb-api.github.io/ai-model-guide/guide-gpt-protocols.html) · [gpt-6.2-sol](https://modb-api.github.io/ai-model-guide/gpt-6.2-sol.html) · [gpt-6.3-astra](https://modb-api.github.io/ai-model-guide/gpt-6.3-astra.html) · [模型 JSON 输出检查器 · JSON Output Checker](https://modb-api.github.io/llm-json-checker/) · [AI 编程助手 · 配置指南](https://modb-api.github.io/ai-coding-api-guide/)
+[GPT 兼容接口：Chat Completions 与 Responses 怎么迁移？](https://guide.modbapi.com/guide-gpt-protocols.html) · [gpt-6.2-sol](https://guide.modbapi.com/gpt-6.2-sol.html) · [gpt-6.3-astra](https://guide.modbapi.com/gpt-6.3-astra.html) · [模型 JSON 输出检查器 · JSON Output Checker](https://kit.modbapi.com/llm-json-checker/) · [AI 编程助手 · 配置指南](https://kit.modbapi.com/ai-coding-api-guide/)

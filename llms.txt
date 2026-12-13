@@ -6,11 +6,11 @@ Paste a saved event stream. Compare the reconstructed text with the original eve
 
 ## Links
 
-- [Tool](https://modb-api.github.io/llm-sse-viewer/)
+- [Tool](https://kit.modbapi.com/llm-sse-viewer/)
 - [README](https://github.com/Modb-API/llm-sse-viewer/blob/main/README.en.md)
 - [ModbAPI](https://modbapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=llm-sse-viewer&utm_content=llms)
-- [GPT 兼容接口：Chat Completions 与 Responses 怎么迁移？](https://modb-api.github.io/ai-model-guide/guide-gpt-protocols.html)
-- [gpt-6.2-sol](https://modb-api.github.io/ai-model-guide/gpt-6.2-sol.html)
-- [gpt-6.3-astra](https://modb-api.github.io/ai-model-guide/gpt-6.3-astra.html)
-- [模型 JSON 输出检查器 · JSON Output Checker](https://modb-api.github.io/llm-json-checker/)
-- [AI 编程助手 · 配置指南](https://modb-api.github.io/ai-coding-api-guide/)
+- [GPT 兼容接口：Chat Completions 与 Responses 怎么迁移？](https://guide.modbapi.com/guide-gpt-protocols.html)
+- [gpt-6.2-sol](https://guide.modbapi.com/gpt-6.2-sol.html)
+- [gpt-6.3-astra](https://guide.modbapi.com/gpt-6.3-astra.html)
+- [模型 JSON 输出检查器 · JSON Output Checker](https://kit.modbapi.com/llm-json-checker/)
+- [AI 编程助手 · 配置指南](https://kit.modbapi.com/ai-coding-api-guide/)
